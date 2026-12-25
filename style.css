@@ -29,6 +29,7 @@ nav{
     background-color: azure;
     outline: 1px solid #333;
     width: 80px;
+    display: flex;
 }
 
 .icon{
