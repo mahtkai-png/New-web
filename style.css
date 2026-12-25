@@ -30,6 +30,8 @@ nav{
     outline: 1px solid #333;
     width: 80px;
     display: flex;
+    align-items: center;
+    flex-direction: column;
 }
 
 .icon{
