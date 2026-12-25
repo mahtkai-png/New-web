@@ -9,14 +9,15 @@ body{
 
 header{
     background-color: aquamarine;
-    min-height: 100px;
+    min-height: 50px;
+    max-height: 100px;
     outline: 1px solid #333;
     display: flex;
     justify-content: space-between;
 }
 #text{
-    width: 30px;
-    height: 13px;
+    width: 100px;
+    height: 30px;
     font-size: 10px;
     border-radius: 10px;
     margin: 10px 15px;
