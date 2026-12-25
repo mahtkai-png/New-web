@@ -9,7 +9,7 @@ body{
 
 header{
     background-color: aquamarine;
-    min-height: 200px;
+    min-height: 100px;
     outline: 1px solid #333;
 }
 
@@ -40,5 +40,5 @@ aside{
 footer{
     background-color: skyblue;
     outline: 1px solid #333;
-    height: 200px;
+    height: 100px;
 }
