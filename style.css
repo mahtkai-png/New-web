@@ -28,7 +28,7 @@ div{
 main{
     background-color: aqua;
     outline: 1px solid #333;
-    flex: 1;
+    flex: 3;
 }
 
 nav{
@@ -50,6 +50,7 @@ aside{
     background-color: beige;
     outline: 1px solid #333;
     width: 300px;
+    flex: 1;
 }
 
 footer{
