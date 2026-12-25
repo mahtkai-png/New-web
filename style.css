@@ -3,4 +3,12 @@
 body{
     margin: 0px;
 }
+
+div{
+    display: flex;
+}
+
+main{
+    flex: 1;
+}
     
