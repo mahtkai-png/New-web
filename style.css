@@ -31,6 +31,10 @@ nav{
     width: 80px;
 }
 
+.icon{
+    margin: 5px;
+}
+
 aside{
     background-color: beige;
     outline: 1px solid #333;
