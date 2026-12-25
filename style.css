@@ -28,13 +28,13 @@ main{
 nav{
     background-color: azure;
     outline: 1px solid #333;
-    width: 150px;
+    width: 80px;
 }
 
 aside{
     background-color: beige;
     outline: 1px solid #333;
-    width: 200px;
+    width: 300px;
 }
 
 footer{
