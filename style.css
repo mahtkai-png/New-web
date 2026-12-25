@@ -6,6 +6,7 @@ body{
 
 div{
     display: flex;
+    height: 1000px;
 }
 
 main{
@@ -14,4 +15,8 @@ main{
 
 nav{
     width: 150px;
+}
+
+aside{
+    width: 200px;
 }
